@@ -1,0 +1,63 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+/.pnpm
+pnpm-lock.yaml
+# /build
+# /dist
+
+# Next.js
+/.next/
+/out/
+
+# Vercel
+.vercel
+
+# Nuxt
+.nuxt
+dist
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local .env files
+.env*.local
+.env
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Tests
+/coverage
+/reports
+.nyc_output
+
+# pnpm
+pnpm-lock.yaml
+
+# IDEs
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Output of 'pnpx create-next-app'
+/public/vercel.svg
+
+recruitment_portal.log
